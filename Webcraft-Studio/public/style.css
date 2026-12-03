@@ -134,6 +134,17 @@ a {
   font-size: 1.25rem;
   line-height: 1;
 }
+.theme-btn svg,
+.menu svg {
+  display: block;
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
 .menu {
   display: none;
 }
@@ -1019,4 +1030,129 @@ h2::after {
 .social-row svg {
   width: 100%;
   height: 100%;
+}
+.hero-in {
+  max-width: 1100px;
+}
+.hero-kicker {
+  display: inline-flex;
+  align-items: center;
+  margin-bottom: 1.2rem;
+  padding: 0.35rem 0.8rem;
+  border: 1px solid rgba(255, 255, 255, 0.28);
+  border-radius: 999px;
+  color: #dce8ff;
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+.hero h1 span {
+  color: #8bb5ff;
+}
+.hero .cta .btn {
+  border-radius: 10px;
+  background: var(--brand);
+}
+.hero .cta .btn.ghost {
+  background: rgba(255, 255, 255, 0.07);
+}
+.hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem 1.3rem;
+  margin-top: 2.2rem;
+  color: #d0dbed;
+  font-size: 0.9rem;
+}
+.hero-points span::before {
+  content: "✓";
+  margin-inline-end: 0.45rem;
+  color: #8bb5ff;
+}
+#services {
+  background:
+    linear-gradient(90deg, rgba(7, 11, 22, 0.58), rgba(7, 11, 22, 0.88)),
+    url(images/hero-bg.jpg) center/cover no-repeat;
+}
+#services .grid {
+  gap: 1rem;
+}
+#services .svc {
+  position: relative;
+  display: flex;
+  min-height: 22rem;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.35rem, 3vw, 2rem);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 18px;
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.16);
+}
+#services .svc:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.24);
+}
+.svc-index {
+  align-self: flex-end;
+  color: var(--brand);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+#services .ico {
+  width: 3.3rem;
+  height: 3.3rem;
+  margin: 0.3rem 0 1.2rem;
+  color: var(--brand);
+  background: var(--icon-bg);
+}
+#services .ico svg {
+  width: 1.55rem;
+  height: 1.55rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+#services .svc h3 {
+  margin-bottom: 0.45rem;
+  color: var(--ink);
+  font-size: 1.25rem;
+}
+#services .svc p {
+  color: #526078;
+  line-height: 1.8;
+}
+.service-details {
+  display: grid;
+  gap: 0.3rem;
+  margin-top: auto;
+  padding: 1.2rem 1.1rem 0 0;
+  color: #465671;
+  font-size: 0.88rem;
+}
+.service-details li::marker {
+  color: var(--brand);
+}
+#services h2::after {
+  background: var(--brand);
+}
+@media (max-width: 720px) {
+  .hero-points {
+    display: grid;
+    gap: 0.35rem;
+    margin-top: 1.5rem;
+  }
+  #services .svc {
+    min-height: 0;
+  }
+  .service-details {
+    margin-top: 1.2rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero::before,
+  .whatsapp-float {
+    animation: none;
+  }
 }

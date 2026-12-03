@@ -68,9 +68,10 @@
   display: flex;
   align-items: center;
   gap: 0.7rem;
-  padding: 0.85rem 1rem;
+  padding: 1rem;
   color: #fff;
-  background: linear-gradient(135deg, var(--brand), var(--accent));
+  background: var(--ink2);
+  border-bottom: 3px solid var(--brand);
 }
 .wc-av {
   display: grid;
