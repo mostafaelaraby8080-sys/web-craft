@@ -413,7 +413,7 @@ messagesBtn.onclick = async () => {
 
 $("#refreshMessages").onclick = loadContactMessages;
 
-const WA_NUMBER = "201024370764";
+const WA_NUMBER = "201225444612";
 function sendViaWhatsApp(d) {
   const lines = [
     "رسالة جديدة من موقع Webcraft Studio",
@@ -519,7 +519,7 @@ window.addEventListener("resize", () => {
 $(".phone").onclick = (e) => {
   if (matchMedia("(pointer:coarse)").matches) return;
   e.preventDefault();
-  const n = "01024370764";
+  const n = "01225444612";
   (navigator.clipboard
     ? navigator.clipboard.writeText(n)
     : Promise.reject()
